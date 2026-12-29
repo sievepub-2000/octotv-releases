@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/500723221",
-    "assets_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/500723221/assets",
-    "upload_url": "https://uploads.github.com/repos/sievepub-2000/octotv-releases/releases/500723221/assets{?name,label}",
-    "html_url": "https://github.com/sievepub-2000/octotv-releases/releases/tag/v3.17.0",
-    "id": 500723221,
+    "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/502356222",
+    "assets_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/502356222/assets",
+    "upload_url": "https://uploads.github.com/repos/sievepub-2000/octotv-releases/releases/502356222/assets{?name,label}",
+    "html_url": "https://github.com/sievepub-2000/octotv-releases/releases/tag/v3.18.0",
+    "id": 502356222,
     "author": {
       "login": "sievepub-2000",
       "id": 276910058,
@@ -26,22 +26,22 @@
       "user_view_type": "public",
       "site_admin": false
     },
-    "node_id": "RE_kwDOWiHzrc4d2G4V",
-    "tag_name": "v3.17.0",
+    "node_id": "RE_kwDOWiHzrc4d8Vj-",
+    "tag_name": "v3.18.0",
     "target_commitish": "main",
-    "name": "OctoTV v3.17.0",
+    "name": "OctoTV v3.18.0",
     "draft": false,
     "immutable": false,
     "prerelease": false,
-    "created_at": "2026-12-28T08:14:18Z",
-    "updated_at": "2026-12-28T11:06:39Z",
-    "published_at": "2026-12-28T11:06:39Z",
+    "created_at": "2026-12-28T11:10:06Z",
+    "updated_at": "2026-12-29T13:20:14Z",
+    "published_at": "2026-12-29T13:20:14Z",
     "assets": [
       {
-        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/957916653",
-        "id": 957916653,
-        "node_id": "RA_kwDOWiHzrc45GKXt",
-        "name": "OctoTV-3.17.0-android-tv-universal.apk",
+        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/965113893",
+        "id": 965113893,
+        "node_id": "RA_kwDOWiHzrc45hngl",
+        "name": "OctoTV-3.18.0-android-tv-universal.apk",
         "label": "",
         "uploader": {
           "login": "sievepub-2000",
@@ -67,17 +67,17 @@
         "content_type": "application/vnd.android.package-archive",
         "state": "uploaded",
         "size": 63411846,
-        "digest": "sha256:7cd839203c1fb10a74558f823e3dfd19fb1a25646188ab973fa77bdb47c567e8",
+        "digest": "sha256:f44c96967b5ca418711f4ba3385a774058d14c56d537ec213260a1f9260dca22",
         "download_count": 0,
-        "created_at": "2026-12-28T10:59:14Z",
-        "updated_at": "2026-12-28T10:59:39Z",
-        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.17.0/OctoTV-3.17.0-android-tv-universal.apk"
+        "created_at": "2026-12-29T12:57:14Z",
+        "updated_at": "2026-12-29T12:57:40Z",
+        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.18.0/OctoTV-3.18.0-android-tv-universal.apk"
       },
       {
-        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/957913009",
-        "id": 957913009,
-        "node_id": "RA_kwDOWiHzrc45GJex",
-        "name": "OctoTV-3.17.0-android-universal.apk",
+        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/965108785",
+        "id": 965108785,
+        "node_id": "RA_kwDOWiHzrc45hmQx",
+        "name": "OctoTV-3.18.0-android-universal.apk",
         "label": "",
         "uploader": {
           "login": "sievepub-2000",
@@ -103,17 +103,17 @@
         "content_type": "application/vnd.android.package-archive",
         "state": "uploaded",
         "size": 64661359,
-        "digest": "sha256:944786bea4042bddb8b64948aef2b5fc52ea5a9d99e1798387239bcee3f90a71",
+        "digest": "sha256:537dffc1e379256cc877f7f59793cd4db1f1218a377be42c15d08b596d8f4e42",
         "download_count": 0,
-        "created_at": "2026-12-28T10:58:30Z",
-        "updated_at": "2026-12-28T10:59:10Z",
-        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.17.0/OctoTV-3.17.0-android-universal.apk"
+        "created_at": "2026-12-29T12:56:17Z",
+        "updated_at": "2026-12-29T12:57:09Z",
+        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.18.0/OctoTV-3.18.0-android-universal.apk"
       },
       {
-        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/957905926",
-        "id": 957905926,
-        "node_id": "RA_kwDOWiHzrc45GHwG",
-        "name": "OctoTV-3.17.0-checksums.sha256",
+        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/965106808",
+        "id": 965106808,
+        "node_id": "RA_kwDOWiHzrc45hlx4",
+        "name": "OctoTV-3.18.0-checksums.sha256",
         "label": "",
         "uploader": {
           "login": "sievepub-2000",
@@ -136,20 +136,20 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "text/plain",
         "state": "uploaded",
         "size": 306,
-        "digest": "sha256:677f7fa1647b2838e75fe70985594b15a8e26a29c717d32cb407c7fef641b47b",
+        "digest": "sha256:ab8c681774ce115b49839146bf2e9112cf34bd8f7ea4b6ec3a59e1693ed91e05",
         "download_count": 0,
-        "created_at": "2026-12-28T10:57:00Z",
-        "updated_at": "2026-12-28T10:57:00Z",
-        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.17.0/OctoTV-3.17.0-checksums.sha256"
+        "created_at": "2026-12-29T12:55:51Z",
+        "updated_at": "2026-12-29T12:55:51Z",
+        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.18.0/OctoTV-3.18.0-checksums.sha256"
       },
       {
-        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/957938529",
-        "id": 957938529,
-        "node_id": "RA_kwDOWiHzrc45GPth",
-        "name": "OctoTV-3.17.0-windows-x86_64.exe",
+        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/965213004",
+        "id": 965213004,
+        "node_id": "RA_kwDOWiHzrc45h_tM",
+        "name": "OctoTV-3.18.0-windows-x86_64.exe",
         "label": "",
         "uploader": {
           "login": "sievepub-2000",
@@ -175,16 +175,16 @@
         "content_type": "application/octet-stream",
         "state": "uploaded",
         "size": 319741440,
-        "digest": "sha256:ad24928d6b0f446eeefc6583737bc8f39fce94258607da44f44b341fedfa8c62",
+        "digest": "sha256:83cae0e5b7177e0bff1dbf84cc929f8b7eedd961c01b0b9bc534319a085f688c",
         "download_count": 0,
-        "created_at": "2026-12-28T11:03:58Z",
-        "updated_at": "2026-12-28T11:06:36Z",
-        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.17.0/OctoTV-3.17.0-windows-x86_64.exe"
+        "created_at": "2026-12-29T13:18:11Z",
+        "updated_at": "2026-12-29T13:20:11Z",
+        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.18.0/OctoTV-3.18.0-windows-x86_64.exe"
       },
       {
-        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/957906108",
-        "id": 957906108,
-        "node_id": "RA_kwDOWiHzrc45GHy8",
+        "url": "https://api.github.com/repos/sievepub-2000/octotv-releases/releases/assets/965107280",
+        "id": 965107280,
+        "node_id": "RA_kwDOWiHzrc45hl5Q",
         "name": "SHA256SUMS",
         "label": "",
         "uploader": {
@@ -208,18 +208,18 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "text/plain",
         "state": "uploaded",
         "size": 306,
-        "digest": "sha256:677f7fa1647b2838e75fe70985594b15a8e26a29c717d32cb407c7fef641b47b",
+        "digest": "sha256:ab8c681774ce115b49839146bf2e9112cf34bd8f7ea4b6ec3a59e1693ed91e05",
         "download_count": 0,
-        "created_at": "2026-12-28T10:57:03Z",
-        "updated_at": "2026-12-28T10:57:03Z",
-        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.17.0/SHA256SUMS"
+        "created_at": "2026-12-29T12:55:58Z",
+        "updated_at": "2026-12-29T12:55:58Z",
+        "browser_download_url": "https://github.com/sievepub-2000/octotv-releases/releases/download/v3.18.0/SHA256SUMS"
       }
     ],
-    "tarball_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/tarball/v3.17.0",
-    "zipball_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/zipball/v3.17.0",
-    "body": "# OctoTV v3.17.0 发布说明\n\n发布日期：2026-12-28  \n版本号：`3.17.0`（Android/iOS `versionCode = 50443`，强制升级下限 `minVersion = 3.17.0`）\n\n## 核心重构与新增特性\n\n### 1. 三级管理员 RBAC 鉴权与严格角色可见性隔离\n- **系统管理员 (`super_admin`)**：拥有全系统最高权限，可对所有管理员、普通用户、用户组、财务、广告、播放源、系统配置与审计日志执行完整 CRUD。\n- **一级管理员 (`admin_l1`)**：新增 `matrixneo248@gmail.com` 一级管理员账号（免邮箱验证直接开通）。可执行除访问/操作系统管理员外的所有管理功能；系统在 SQL 层与接口层对其完全屏蔽 `super_admin` 账号（用户列表、搜索、统计总数、单用户/订单/退款接口防枚举 `404`、用户组批量同步保护及审计日志过滤均彻底不可见）。\n- **二级管理员 (`admin_l2`，兼容历史 `admin`)**：严格禁止访问/修改财务配置、广告配置、系统设置、审计日志以及用户/用户组的增删改操作（统一返回 `403`），且对系统管理员与一级管理员完全不可见；仅保留播放源管理、总览查看及普通用户/用户组只读视图。\n- **标准化工程规范**：云端 ES Modules 采用标准 `resource:action` 细粒度权限矩阵与统一 RBAC 模块（`src/rbac.mjs`），同步沉淀架构规范文档 `docs/octotv/architecture/naming-and-rbac.md`。\n\n### 2. 免费 / 收费用户分级、用户组权限与精细化广告控制\n- **用户组统一治理 (`/api/admin/groups`)**：将用户划分为免费用户组（`free`）与可配置的收费用户组（`pro` / `vip` / 自定义付费档），支持组级功能权限（11 项功能开关、并发设备上限、画质上限）、组级广告策略及批量成员增删与个人覆盖重置；**对用户组的操作即时生效于组内全体成员**。\n- **自动免广告 + 收费组局部广告开关**：\n  - 免费用户默认强制观看片头视频广告与静态图片展示广告。\n  - 收费用户开通或划入付费组后自动启用全免广告。\n  - 系统管理员与一级管理员可在后台针对任意收费组（或单个用户覆盖）精细开关部分广告（例如对收费用户单独开启静态图片横幅广告 `image_banner` 或指定广告位，同时保持片头视频无广告）。\n\n### 3. KMP 全端客户端同步升级（Windows / Android / Android TV）\n- `ClientAdsGateway` 与 `ClientEntitlement` 完整同步云端 `accountType`、`groupId`、`groupName`、`adPolicy` 与 `features`；片头广告与静态横幅统一遵循 `shouldShowAd(slotKey, adType)` 权威判定。\n- 修复 `AdPrerollOverlay` 在无 `LocalContext` 场景的安全性，并在登出时同步清空权益缓存、在途请求校验凭证一致性，杜绝切换账号时的权益残留。\n- 账户页支持展示四类角色标识、当前所属用户组、实时广告策略与画质/设备配额。\n\n## 发布产物（仅保留 v3.17.0）\n- `OctoTV-3.17.0-windows-x86_64.exe`\n- `OctoTV-3.17.0-android-universal.apk`\n- `OctoTV-3.17.0-android-tv-universal.apk`\n- `OctoTV-3.17.0-checksums.sha256`、`SHA256SUMS`\n"
+    "tarball_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/tarball/v3.18.0",
+    "zipball_url": "https://api.github.com/repos/sievepub-2000/octotv-releases/zipball/v3.18.0",
+    "body": "# OctoTV v3.18.0 发布说明\n\n发布日期：2026-12-29  \n版本号：`3.18.0`（Android/iOS `versionCode = 50444`，强制升级下限 `minVersion = 3.18.0`）\n\n## 核心修复与全频道播放稳定性升级\n\n### 1. 网页门户双模人机安全验证（彻底解决登录验证加载失败）\n- 新增同源第一方安全人机校验模块（`GET /api/auth/challenge`、`POST /api/auth/challenge/verify`），采用 HMAC-SHA256 签名挑战令牌、随机矢量图形算式（客户端不接触明文答案）、IP 哈希绑定、频控及基于 D1 `verifications` 主键原子一次性防重放消费机制。\n- Web 端登录、注册与找回密码界面自动优先加载 Cloudflare Turnstile；当第三方验证脚本加载超时（4.5s）或因网络阻断失败时无缝降级至同源第一方安全验证（支持全部 15 种语言），消除“Verification widget failed to load”导致的登录按钮永久锁死问题。\n- 将定价与订阅说明卡片从公开官网首页迁至用户登录后账户门户首屏，公开首页保持简洁下载与登录入口。\n\n### 2. 全频道播放稳定性与流媒体代理核心修复\n- **消除 HLS 预取队头阻塞死锁 (`server/bun-media/src/media-proxy.ts`)**：移除 `rewritePlaylist()` 阶段的 4 路并发激进预取及 `serve()` 中对未就绪预取分片的 `await entry.promise` 阻塞；已就绪分片 0ms 内存命中，未就绪分片立即直连流式转发，将首片 TTFB 由 15s 超时降至数百毫秒级。\n- **消除长流传输中断与连接泄漏**：改用响应头超时（25s）叠加流式停顿监控（45s）与 VOD 总时长上限（180s）机制，避免 `AbortSignal.timeout` 在传输中途触发 `TimeoutError` 重置连接，同时保障直播流持续稳定播放与慢速源防泄露。\n- **修复短剧、抖音推荐与抖音直播全链条播放**：\n  - 兼容短剧插件返回的 `/api/hls?u=...` 与 `/api/media?u=...` 代理格式并接入 `MediaProxy`（修复七猫短剧 HLS 与西饭短剧 MP4 播放 502，自动规范开放式 `Range` 防止上游挂起），同时在 `/api/sources` 动态过滤上游已失效的短剧子源。\n  - 修复抖音推荐视频无 `.mp4` 路径后缀被误判为 `.m3u8` 触发预热超时的问题，自动识别为 `.mp4` 流式直出。\n  - 修复抖音直播默认热门频道（`channelId=1`）偶发空列表问题，自动聚合活跃分区并按在线人数排序展示。\n  - **修复 Kubb / IYF（`requested:website:yfsp`）直链解析 (`browser-pipeline.ts`)**：新增免浏览器签名直连 `v3/video/play` 解析路径（自动跳过 20 秒片头广告 MP4、选取最高码率可用 HLS 流并校验 SSRF），无需登录或额外参数即可 300ms 内完成 `kubb.tv` / `iyf.tv` 播放解析，同时修复 D1 UUID `sourceId` 未触发解析的缺陷。\n- **客户端 HLS 预读并发优化 (`PlatformHlsPlaybackPreparer.kt`)**：将客户端并发预读窗口收敛至 `lookahead = 2`、信号量 `2`、单分片超时 `30s`，降低起播带宽竞争。\n\n### 3. 深度媒体流健康探活与全源清理\n- 升级云端 `probeSourceHealth()` 与 `probePlayableMediaUrl()`：不再仅凭分类列表或 M3U 头部判活，而是实际下钻校验 CMS 影片直链/分片及 IPTV 直播流字节可用性（直播取滑动窗口最新分片、拒绝 HTML/JSON/XML 伪 200 错误页，并将队列批次收敛至 4 源/批以贴合 Cloudflare Workers 免费子请求配额）。\n- 完成全频道下发源全量实测，恢复 `kubb.tv` / `iyf.tv` 可用下发，并隔离 5 个已确认失效或不可达源（`ikunzyapi`、`apibdzy`、`wujinapi.cc`、`wujinapi.com`、`fanmingming/ipv6.m3u`），确保向客户端下发的全部播放源均可在客户端真实播放。\n\n### 4. 安全审计闭环 (`glm5.3`)\n- 完成覆盖 Cloudflare Worker、Bun 媒体代理、Web 门户与 Kotlin 客户端的全量三批次 `glm5.3` 安全与可靠性审计，闭环修复短剧 Range 校验与上限、设备密钥吊销独立 KV 命名空间防 TOCTOU、`segCache` 原子记账与 LRU 刷新及前端验证码竞态/无障碍问题。\n\n## 发布产物（仅保留 v3.18.0）\n- `OctoTV-3.18.0-windows-x86_64.exe`\n- `OctoTV-3.18.0-android-universal.apk`\n- `OctoTV-3.18.0-android-tv-universal.apk`\n- `OctoTV-3.18.0-checksums.sha256`、`SHA256SUMS`\n"
   }
 ]
